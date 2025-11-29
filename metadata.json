@@ -1,0 +1,7 @@
+{
+  "name": "InstaSketch Pro",
+  "description": "A client-side image to pencil sketch converter using mathematical pixel manipulation, enhanced with Gemini AI for artistic analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
